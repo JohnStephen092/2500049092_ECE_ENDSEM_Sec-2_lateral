@@ -1,0 +1,13 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "npm",
+			"script": "dev",
+			"path": "endsem1/airport",
+			"problemMatcher": [],
+			"label": "npm: dev - endsem1/airport",
+			"detail": "vite"
+		}
+	]
+}
